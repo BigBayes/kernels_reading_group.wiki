@@ -7,7 +7,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 |   06/07/2015   |   Dino    |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides2_2014.pdf)   |
 | 13/07/2015     | Thibaut   | Kernel Embeddings of Conditional Distributions | [SigProcMag paper](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf)   |
 | 20/07/2015     |    Dino   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
-| 27/07/2015     |   Summer break :)     | reading 'A La Carte' for homework                 |           |
+| 27/07/2015     |   no meeting     | reading 'A La Carte' for homework                 |           |
 | 03/08/2015     |  FX       | On the Equivalence between Quadrature Rules and Random Features  |[Bach2015](https://hal.archives-ouvertes.fr/hal-01118276/document) | 
 | 10/08/2015     |  no meeting      |   | | 
 | 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
