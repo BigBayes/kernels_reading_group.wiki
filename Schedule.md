@@ -1,0 +1,49 @@
+Welcome to the Kernels wiki!
+
+Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
+
+| Date           | Presenter | Topic                  | Materials |
+|----------------|-----------|------------------------|-----------|
+|   06/07/2015   |   Dino    |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides2_2014.pdf)   |
+| 13/07/2015     | Thibaut   | Kernel Embeddings of Conditional Distributions | [SigProcMag paper](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf)   |
+| 20/07/2015     |    Dino   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
+| 27/07/2015     |   Summer break :)     | reading 'A La Carte' for homework                 |           |
+| 03/08/2015     |  FX       | On the Equivalence between Quadrature Rules and Random Features  |[Bach2015](https://hal.archives-ouvertes.fr/hal-01118276/document) | 
+| 10/08/2015     |  no meeting      |   | | 
+| 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
+| 24/08/2015     |  Jovana         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) | 
+| 31/08/2015     |  Frauke      | ?  | |
+| 07/09/2015     |  Zhu         | ?  | | 
+| 14/09/2015     |  Gianni?     | ?  | | 
+| 21/09/2015     |  Qinyi       | ?  | | 
+
+**Past Reading:**
+
+1. [Kernel Embeddings of Conditional Distributions.](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf) Song, L., Gretton, A., and Fukumizu, K. IEEE Signal Processing Magazine, 2013.
+2. [Random Features for Large-Scale Kernel Machines.](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf) A. Rahimi and B. Recht, NIPS 2007. 
+3. [Fastfood - Computing Hilbert Space Expansions in loglinear time.](http://arxiv.org/abs/1408.3060) Quoc Le, Tamas Sarlos and Alexander Smola, ICML 2013. 
+4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015. 
+
+**Future Reading:**
+
+1. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
+
+2. Deep Convolutional Networks are Hierarchical Kernel Machines. Fabio Anselmi,Lorenzo Rosasco, Cheston Tan, Tomaso Poggio, 2015. http://cbmm.mit.edu/sites/default/files/publications/CBMM%20Memo%20035_rev4.pdf
+
+3. (Dino) Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
+ 
+4. (Zhu Li) Dougal J. Sutherland, Jeff Schneider. On the Error of Random Fourier Features. http://arxiv.org/abs/1506.02785
+
+5. A la Carte - Learning Fast Kernels. Zichao Yang, Alexander J. Smola, Le Song, Andrew Gordon Wilson. http://arxiv.org/abs/1412.6493
+
+6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
+
+7. (Jovana) Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
+
+8. Nystrom Method vs Random Fourier Features: A Theoretical and Empirical Comparison. Yang, Tianbao and Li, Yu-feng and Mahdavi, Mehrdad and Jin, Rong and Zhou, Zhi-Hua. Advances in Neural Information Processing Systems 25, 2012.
+
+9. (Jovana) Two-stage Sampled Learning Theory on Distributions. Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur. http://arxiv.org/abs/1402.1754
+
+10. (Qinyi) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters (2015). Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations. Statistics and Computing. http://arxiv.org/abs/1501.06794
+
+11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
