@@ -1,5 +1,3 @@
-Welcome to the Kernels wiki!
-
 Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 
 | Date           | Presenter | Topic                  | Materials |
