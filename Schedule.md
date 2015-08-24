@@ -10,7 +10,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 | 10/08/2015     |  no meeting      |   | | 
 | 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
 | 24/08/2015     | Dan | DPPs | |
-| 31/08/2015     |  Frauke      | ?  | |
+| 31/08/2015     |  ?      | ?  | |
 | 07/09/2015     |  Zhu         | ?  | | 
 | 14/09/2015     |  Gianni?     | ?  | | 
 | 21/09/2015     |  Qinyi       | ?  | | 
