@@ -11,7 +11,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 | 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
 | 24/08/2015     | Dan | Determinantal Point Processes | |
 | 31/08/2015     |  no meeting      | Bank Holiday  | |
-| 07/09/2015     |  Zhu         | ?  | | 
+| 07/09/2015     |  Zhu         | On the Error of Random Fourier Features  | [paper](http://arxiv.org/abs/1506.02785)| 
 | 14/09/2015     |  Gianni?     | ?  | | 
 | 21/09/2015     |  Qinyi       | ?  | | 
 | 28/09/2015     |  Jovana         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) | 
