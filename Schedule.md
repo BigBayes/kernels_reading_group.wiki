@@ -2,7 +2,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
-|   06/07/2015   |   Dino    |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/Theory_slides2_2014.pdf)   |
+|   06/07/2015   |   Dino    |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides2_2014.pdf)   |
 | 13/07/2015     | Thibaut   | Kernel Embeddings of Conditional Distributions | [SigProcMag paper](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf)   |
 | 20/07/2015     |    Dino   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
 | 27/07/2015     |   no meeting     | reading 'A La Carte' for homework                 |           |
