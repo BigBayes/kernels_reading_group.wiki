@@ -12,7 +12,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 | 24/08/2015     | Dan | Determinantal Point Processes | |
 | 31/08/2015     |  no meeting      | Bank Holiday  | |
 | 07/09/2015     |  Zhu         | On the Error of Random Fourier Features  | [paper](http://arxiv.org/abs/1506.02785)| 
-| 14/09/2015     |  Gianni?     | ?  | | 
+| 14/09/2015     |  Gianni     | Invariant Scattering Convolution Networks |[paper 1](http://www.di.ens.fr/data/publications/papers/pami-final.pdf), [paper 2](http://arxiv.org/pdf/1101.2286.pdf) | 
 | 21/09/2015     |  Qinyi       | ?  | | 
 | 28/09/2015     |  Jovana         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) | 
 
@@ -21,7 +21,8 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 1. [Kernel Embeddings of Conditional Distributions.](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf) Song, L., Gretton, A., and Fukumizu, K. IEEE Signal Processing Magazine, 2013.
 2. [Random Features for Large-Scale Kernel Machines.](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf) A. Rahimi and B. Recht, NIPS 2007. 
 3. [Fastfood - Computing Hilbert Space Expansions in loglinear time.](http://arxiv.org/abs/1408.3060) Quoc Le, Tamas Sarlos and Alexander Smola, ICML 2013. 
-4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015. 
+4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015.
+5. [On the Error of Random Fourier Features.](http://arxiv.org/abs/1506.02785) Dougal J. Sutherland, Jeff Schneider, UAI 2015.  
 
 **Future Reading:**
 
@@ -31,8 +32,6 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 
 3. (Dino) Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
  
-4. (Zhu Li) Dougal J. Sutherland, Jeff Schneider. On the Error of Random Fourier Features. http://arxiv.org/abs/1506.02785
-
 5. A la Carte - Learning Fast Kernels. Zichao Yang, Alexander J. Smola, Le Song, Andrew Gordon Wilson. http://arxiv.org/abs/1412.6493
 
 6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
