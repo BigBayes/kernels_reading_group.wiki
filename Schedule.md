@@ -17,6 +17,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
 | 28/09/2015     |  Jovana         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
 | 05/10/2015     |  Frauke?         | Reproducing kernel Hilbert spaces of Gaussian priors  | [paper] (http://arxiv.org/pdf/0805.3252.pdf) | 
 | 12/10/2015     |  Qinyi?         | ?  | ? |  
+| 19/10/2015     |  Tamara?        | ?  | ? |  
 
 **Past Reading:**
 
