@@ -1,4 +1,4 @@
-Meetings are on **Mondays 3.15pm at OCGF meeting room B**.
+Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified otherwise.
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
