@@ -9,14 +9,14 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 | 03/08/2015     |  FX       | On the Equivalence between Quadrature Rules and Random Features  |[Bach2015](https://hal.archives-ouvertes.fr/hal-01118276/document) | 
 | 10/08/2015     |  no meeting      |   | | 
 | 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
-| 24/08/2015     | Dan | Determinantal Point Processes |[paper](http://arxiv.org/abs/1207.6083) |
+| 24/08/2015     | Dan Fess | Determinantal Point Processes |[paper](http://arxiv.org/abs/1207.6083) |
 | 31/08/2015     |  no meeting      | Bank Holiday  | |
-| 07/09/2015     |  Zhu         | On the Error of Random Fourier Features  | [paper](http://arxiv.org/abs/1506.02785)| 
-| 14/09/2015     |  Gianni     | Invariant Scattering Convolution Networks |[paper 1](http://www.di.ens.fr/data/publications/papers/pami-final.pdf), [paper 2](http://arxiv.org/pdf/1101.2286.pdf) | 
-| 21/09/2015 **starting at an unusual time: 2pm**    |  Martin Strazar    |   | | 
-| 28/09/2015     |  Jovana         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
-| 05/10/2015     |  Frauke?         | Reproducing kernel Hilbert spaces of Gaussian priors  | [paper] (http://arxiv.org/pdf/0805.3252.pdf) | 
-| 12/10/2015     |  Qinyi?         | ?  | ? |  
+| 07/09/2015     |  Zhu Li         | On the Error of Random Fourier Features  | [paper](http://arxiv.org/abs/1506.02785)| 
+| 14/09/2015     |  Gianni Franchi    | Invariant Scattering Convolution Networks |[paper 1](http://www.di.ens.fr/data/publications/papers/pami-final.pdf), [paper 2](http://arxiv.org/pdf/1101.2286.pdf) | 
+| 21/09/2015 **2pm**    |  Martin Strazar    |   | | 
+| 28/09/2015     |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
+| 05/10/2015     |  Frauke Harms         | Reproducing kernel Hilbert spaces of Gaussian priors  | [paper] (http://arxiv.org/pdf/0805.3252.pdf) | 
+| 12/10/2015     |  Qinyi Zhang      | ?  | ? |  
 | 19/10/2015     |  Tamara?        | ?  | ? |  
 
 **Past Reading:**
