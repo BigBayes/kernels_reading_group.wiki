@@ -14,10 +14,11 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 | 07/09/2015     |  Zhu Li         | On the Error of Random Fourier Features  | [paper](http://arxiv.org/abs/1506.02785)| 
 | 14/09/2015     |  Gianni Franchi    | Invariant Scattering Convolution Networks |[paper 1](http://www.di.ens.fr/data/publications/papers/pami-final.pdf), [paper 2](http://arxiv.org/pdf/1101.2286.pdf) | 
 | 21/09/2015 **2pm**    |  Martin Strazar    | Learning the kernel matrix via predictive low-rank approximations  |  | 
-| 28/09/2015     |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
-| 05/10/2015     |  Frauke Harms?         | Reproducing kernel Hilbert spaces of Gaussian priors  | [paper] (http://arxiv.org/pdf/0805.3252.pdf) | 
-| 12/10/2015     |  Qinyi Zhang?      | ?  | ? |  
-| 19/10/2015     |  Tamara Fernandez-Aguilar?        | ?  | ? |  
+| 28/09/2015     |  no meeting      |   | | 
+|  05/10/2015    |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
+|  12/10/2015    |  Frauke Harms?         | Reproducing kernel Hilbert spaces of Gaussian priors  | [paper] (http://arxiv.org/pdf/0805.3252.pdf) | 
+| 19/10/2015     |  Qinyi Zhang?      | ?  | ? |  
+| 26/10/2015   |  Tamara Fernandez-Aguilar?        | ?  | ? |  
 
 **Past Reading:**
 
