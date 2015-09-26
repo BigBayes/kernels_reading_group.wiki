@@ -52,3 +52,5 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
 
 12. Kernels for Vector-Valued Functions: a Review. Mauricio A. Alvarez, Lorenzo Rosasco, Neil D. Lawrence. http://arxiv.org/abs/1106.6251
+
+13. Neal, R. M. (1994) ``Priors for infinite networks'', Technical Report CRG-TR-94-1, Dept. of Computer Science, University of Toronto [pdf](http://www.cs.toronto.edu/~radford/ftp/pin.pdf)
