@@ -34,13 +34,13 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 2. Deep Convolutional Networks are Hierarchical Kernel Machines. Fabio Anselmi,Lorenzo Rosasco, Cheston Tan, Tomaso Poggio, 2015. http://cbmm.mit.edu/sites/default/files/publications/CBMM%20Memo%20035_rev4.pdf
 
-3. (Dino) Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
+3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
  
 5. A la Carte - Learning Fast Kernels. Zichao Yang, Alexander J. Smola, Le Song, Andrew Gordon Wilson. http://arxiv.org/abs/1412.6493
 
 6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
 
-7. (Jovana) Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
+7. Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
 
 8. Nystrom Method vs Random Fourier Features: A Theoretical and Empirical Comparison. Yang, Tianbao and Li, Yu-feng and Mahdavi, Mehrdad and Jin, Rong and Zhou, Zhi-Hua. Advances in Neural Information Processing Systems 25, 2012.
 
@@ -49,3 +49,5 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 10. (Qinyi) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters (2015). Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations. Statistics and Computing. http://arxiv.org/abs/1501.06794
 
 11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
+
+12. Kernels for Vector-Valued Functions: a Review. Mauricio A. Alvarez, Lorenzo Rosasco, Neil D. Lawrence. http://arxiv.org/abs/1106.6251
