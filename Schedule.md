@@ -18,7 +18,8 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 |  05/10/2015    |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
 |  12/10/2015    |  Qinyi Zhang?         | ?  | ? | 
 | 19/10/2015     |    Tamara Fernandez-Aguilar?    | ?  | ? |  
-| 26/10/2015   |     Seth    | ?  | ? |  
+| 26/10/2015   |     Seth    | ?  | ? | 
+| 02/11/2015   |     Dino    | ?  | ? |  
 
 **Past Reading:**
 
