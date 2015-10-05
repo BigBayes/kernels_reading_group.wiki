@@ -16,7 +16,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 | 21/09/2015 **2pm**    |  Martin Strazar    | Learning the kernel matrix via predictive low-rank approximations  |  | 
 | 28/09/2015     |  *no meeting*      |   | | 
 |  05/10/2015 **3.30pm**    |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
-|  12/10/2015    |  Qinyi Zhang?         | ?  | ? | 
+|  12/10/2015    |  Qinyi Zhang         | Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations  | [paper](http://arxiv.org/abs/1501.06794) | 
 | 19/10/2015     |    Tamara Fernandez-Aguilar?    | ?  | ? |  
 | 26/10/2015   |     Seth    | ?  | ? | 
 | 02/11/2015   |     Dino    | ?  | ? |  
@@ -28,6 +28,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 3. [Fastfood - Computing Hilbert Space Expansions in loglinear time.](http://arxiv.org/abs/1408.3060) Quoc Le, Tamas Sarlos and Alexander Smola, ICML 2013. 
 4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015.
 5. [On the Error of Random Fourier Features.](http://arxiv.org/abs/1506.02785) Dougal J. Sutherland, Jeff Schneider, UAI 2015.  
+6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur. 
 
 **Future reading candidates:**
 
@@ -45,7 +46,6 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 8. Nystrom Method vs Random Fourier Features: A Theoretical and Empirical Comparison. Yang, Tianbao and Li, Yu-feng and Mahdavi, Mehrdad and Jin, Rong and Zhou, Zhi-Hua. Advances in Neural Information Processing Systems 25, 2012.
 
-9. (Jovana) Two-stage Sampled Learning Theory on Distributions. Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur. http://arxiv.org/abs/1402.1754
 
 10. (Qinyi) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters (2015). Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations. Statistics and Computing. http://arxiv.org/abs/1501.06794
 
