@@ -32,7 +32,9 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 **Future reading candidates:**
 
-1. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
+1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, http://arxiv.org/abs/1505.03906
+
+2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
 
 2. Deep Convolutional Networks are Hierarchical Kernel Machines. Fabio Anselmi,Lorenzo Rosasco, Cheston Tan, Tomaso Poggio, 2015. http://cbmm.mit.edu/sites/default/files/publications/CBMM%20Memo%20035_rev4.pdf
 
