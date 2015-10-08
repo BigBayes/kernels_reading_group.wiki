@@ -2,9 +2,9 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
-| 02/11/2015   |     Dino    | ?  | ? |  
-| 26/10/2015   |     Seth    | ?  | ? | 
-| 19/10/2015     |    Tamara Fernandez-Aguilar    | ?  | ? |  
+| 02/11/2015   |     Dino    | TBD  | TBD |  
+| 26/10/2015   |     Seth    | TBD  | TBD | 
+| 19/10/2015     |    Tamara Fernandez-Aguilar    | TBD  | TBD |  
 |  12/10/2015    |  Qinyi Zhang         | Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations  | [paper](http://arxiv.org/abs/1501.06794) | 
 |  05/10/2015 **3.30pm**    |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
 | 28/09/2015     |  *no meeting*      |   | | 
