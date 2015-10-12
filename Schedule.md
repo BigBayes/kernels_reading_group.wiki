@@ -3,7 +3,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
 | 02/11/2015   |     Heiko Strathmann    | Gradient-free Hamiltonian Monte Carlo with Efficient Kernel Exponential Families  | [paper](http://arxiv.org/abs/1506.02564), [blogpost](http://herrstrathmann.de/kamiltonian-monte-carlo/), [Og1](https://xianblog.wordpress.com/2015/06/29/kamiltonian-monte-carlo-no-typo/), [Og2](https://xianblog.wordpress.com/2015/07/03/kamiltonian-monte-carlo-no-typo-2/)  |  
-| 26/10/2015   |     Seth    | TBD  | TBD | 
+| 26/10/2015   |     Seth Flaxman    | TBD  | TBD | 
 | 19/10/2015 **3.30pm**    |    Tamara Fernandez-Aguilar    | Posterior Consistency in Nonparametric Regression Problems under Gaussian Process Priors  | [paper](http://www.stat.cmu.edu/tr/tr809/tr809.pdf) |  
 |  12/10/2015    |  Qinyi Zhang         | Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations  | [paper](http://arxiv.org/abs/1501.06794) | 
 |  05/10/2015 **3.30pm**    |  Jovana Mitrovic         | Two-stage Sampled Learning Theory on Distributions  | [DistReg] (http://arxiv.org/abs/1402.1754) |
@@ -28,7 +28,8 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 3. [Fastfood - Computing Hilbert Space Expansions in loglinear time.](http://arxiv.org/abs/1408.3060) Quoc Le, Tamas Sarlos and Alexander Smola, ICML 2013. 
 4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015.
 5. [On the Error of Random Fourier Features.](http://arxiv.org/abs/1506.02785) Dougal J. Sutherland, Jeff Schneider, UAI 2015.  
-6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur. 
+6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur.
+7. [Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations](http://arxiv.org/abs/1501.06794) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters, Statistics and Computing (2015). 
 
 **Future reading candidates:**
 
@@ -48,8 +49,6 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 8. Nystrom Method vs Random Fourier Features: A Theoretical and Empirical Comparison. Yang, Tianbao and Li, Yu-feng and Mahdavi, Mehrdad and Jin, Rong and Zhou, Zhi-Hua. Advances in Neural Information Processing Systems 25, 2012.
 
-
-10. (Qinyi) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters (2015). Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations. Statistics and Computing. http://arxiv.org/abs/1501.06794
 
 11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
 
