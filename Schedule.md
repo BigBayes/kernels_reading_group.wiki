@@ -28,7 +28,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 3. [Fastfood - Computing Hilbert Space Expansions in loglinear time.](http://arxiv.org/abs/1408.3060) Quoc Le, Tamas Sarlos and Alexander Smola, ICML 2013. 
 4.  [On the Equivalence between Quadrature Rules and Random Features.](https://hal.archives-ouvertes.fr/hal-01118276/document) F. Bach. Technical report, HAL-01118276, 2015.
 5. [On the Error of Random Fourier Features.](http://arxiv.org/abs/1506.02785) Dougal J. Sutherland, Jeff Schneider, UAI 2015.  
-6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur.
+6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur, AISTATS, 2015.
 7. [Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations](http://arxiv.org/abs/1501.06794) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters, Statistics and Computing (2015). 
 
 **Future reading candidates:**
