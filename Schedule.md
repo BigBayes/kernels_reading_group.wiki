@@ -14,7 +14,7 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 | 31/08/2015     |  *no meeting*      |   | |
 | 24/08/2015     | Dan Fess | Determinantal Point Processes |[paper](http://arxiv.org/abs/1207.6083) |
 | 17/08/2015     |  Zoltan Szabo   | Sketching for least squares problems and kernel ridge regression   | [paper1](http://arxiv.org/abs/1411.0347), [paper2](http://arxiv.org/abs/1501.06195)| 
-| 10/08/2015     |  no meeting      |   | | 
+| 10/08/2015     |  *no meeting*      |   | | 
 | 03/08/2015     |  Francois-Xavier Briol       | On the Equivalence between Quadrature Rules and Random Features  |[Bach2015](https://hal.archives-ouvertes.fr/hal-01118276/document) | 
 | 27/07/2015     |   *no meeting*     |                  |           |
 | 20/07/2015     |    Dino   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
@@ -37,8 +37,6 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
 
-2. Deep Convolutional Networks are Hierarchical Kernel Machines. Fabio Anselmi,Lorenzo Rosasco, Cheston Tan, Tomaso Poggio, 2015. http://cbmm.mit.edu/sites/default/files/publications/CBMM%20Memo%20035_rev4.pdf
-
 3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
  
 5. A la Carte - Learning Fast Kernels. Zichao Yang, Alexander J. Smola, Le Song, Andrew Gordon Wilson. http://arxiv.org/abs/1412.6493
@@ -46,9 +44,6 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
 
 7. Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
-
-8. Nystrom Method vs Random Fourier Features: A Theoretical and Empirical Comparison. Yang, Tianbao and Li, Yu-feng and Mahdavi, Mehrdad and Jin, Rong and Zhou, Zhi-Hua. Advances in Neural Information Processing Systems 25, 2012.
-
 
 11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
 
