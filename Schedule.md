@@ -38,6 +38,8 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
 
 3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
+
+4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
  
 5. A la Carte - Learning Fast Kernels. Zichao Yang, Alexander J. Smola, Le Song, Andrew Gordon Wilson. http://arxiv.org/abs/1412.6493
 
@@ -49,4 +51,4 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 12. Kernels for Vector-Valued Functions: a Review. Mauricio A. Alvarez, Lorenzo Rosasco, Neil D. Lawrence. http://arxiv.org/abs/1106.6251
 
-13. Neal, R. M. (1994) ``Priors for infinite networks'', Technical Report CRG-TR-94-1, Dept. of Computer Science, University of Toronto [pdf](http://www.cs.toronto.edu/~radford/ftp/pin.pdf)
+13. Neal, R. M. (1994) ``Priors for infinite networks'', Technical Report CRG-TR-94-1, Dept. of Computer Science, University of Toronto. [pdf](http://www.cs.toronto.edu/~radford/ftp/pin.pdf)
