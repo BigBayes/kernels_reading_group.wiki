@@ -33,11 +33,13 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 
 **Future reading candidates:**
 
-1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, http://arxiv.org/abs/1505.03906
+1. Feature Hashing for Large Scale Multitask Learning. K. Q. Weinberger, A. Dasgupta, J. Langford, A. Smola, J. Attenberg. ICML 2009. [pdf](http://arxiv.org/pdf/0902.2206)
 
-2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf
+1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, [arxiv](http://arxiv.org/abs/1505.03906)
 
-3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. http://arxiv.org/abs/1411.0900
+2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
+
+3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. [arxiv](http://arxiv.org/abs/1411.0900)
 
 4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
  
