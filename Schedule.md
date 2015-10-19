@@ -33,8 +33,11 @@ Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified othe
 5. [On the Error of Random Fourier Features.](http://arxiv.org/abs/1506.02785) Dougal J. Sutherland, Jeff Schneider, UAI 2015.  
 6. [Two-stage Sampled Learning Theory on Distributions.](http://arxiv.org/abs/1402.1754) Zoltan Szabo, Arthur Gretton, Barnabas Poczos, Bharath Sriperumbudur, AISTATS, 2015.
 7. [Computing Functions of Random Variables via Reproducing Kernel Hilbert Space Representations](http://arxiv.org/abs/1501.06794) B. Scholkopf, K. Muandet, K. Fukumizu, J. Peters, Statistics and Computing (2015). 
+8. [Posterior Consistency in Nonparametric Regression Problems under Gaussian Process Priors](http://www.stat.cmu.edu/tr/tr809/tr809.pdf), T.Choi and M.J.Schervish
 
 **Future reading candidates:**
+
+1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
 
 1. Feature Hashing for Large Scale Multitask Learning. K. Q. Weinberger, A. Dasgupta, J. Langford, A. Smola, J. Attenberg. ICML 2009. [pdf](http://arxiv.org/pdf/0902.2206)
 
