@@ -1,4 +1,5 @@
-Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified otherwise.
+Meetings are on **Mondays 3.15pm at OCGF meeting room B**, unless specified otherwise.  
+Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like to participate.
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
