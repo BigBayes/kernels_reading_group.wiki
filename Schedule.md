@@ -4,8 +4,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
 | 23/11/2015   |     Xiaoyu Lu    | TBD  | TBD | 
-| 16/11/2015   |     TBD    | TBD  | TBD | 
-| 09/11/2015   |     TBD    | TBD  | TBD | 
+| 16/11/2015   |     Dino    | TBD  | TBD | 
+| 09/11/2015   |     *no meeting*   |   |  | 
 | 02/11/2015   |     Heiko Strathmann    | Gradient-free Hamiltonian Monte Carlo with Efficient Kernel Exponential Families  | [paper](http://arxiv.org/abs/1506.02564), [blogpost](http://herrstrathmann.de/kamiltonian-monte-carlo/), [Og1](https://xianblog.wordpress.com/2015/06/29/kamiltonian-monte-carlo-no-typo/), [Og2](https://xianblog.wordpress.com/2015/07/03/kamiltonian-monte-carlo-no-typo-2/)  |  
 | 26/10/2015   |     Seth Flaxman    | Bayesian Kernel Models  | [main focus: paper 1](http://www.jmlr.org/papers/volume8/pillai07a/pillai07a.pdf) [supplementary paper 2](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.69.9034) | 
 | 19/10/2015 **3.30pm**    |    Tamara Fernandez-Aguilar    | Posterior Consistency in Nonparametric Regression Problems under Gaussian Process Priors  | [paper](http://www.stat.cmu.edu/tr/tr809/tr809.pdf) |  
