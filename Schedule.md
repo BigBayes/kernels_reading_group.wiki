@@ -3,8 +3,9 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
+| 30/11/2015   |     Krikamol Muandet    | TBD  | TBD | 
 | 23/11/2015   |     Xiaoyu Lu    | TBD  | TBD | 
-| 16/11/2015   |     Dino    | TBD  | TBD | 
+| 16/11/2015   |     Dino Sejdinovic    | TBD  | TBD | 
 | 09/11/2015   |     *no meeting*   |   |  | 
 | 02/11/2015   |     Heiko Strathmann    | Gradient-free Hamiltonian Monte Carlo with Efficient Kernel Exponential Families  | [paper](http://arxiv.org/abs/1506.02564), [blogpost](http://herrstrathmann.de/kamiltonian-monte-carlo/), [Og1](https://xianblog.wordpress.com/2015/06/29/kamiltonian-monte-carlo-no-typo/), [Og2](https://xianblog.wordpress.com/2015/07/03/kamiltonian-monte-carlo-no-typo-2/)  |  
 | 26/10/2015   |     Seth Flaxman    | Bayesian Kernel Models  | [main focus: paper 1](http://www.jmlr.org/papers/volume8/pillai07a/pillai07a.pdf) [supplementary paper 2](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.69.9034) | 
@@ -21,9 +22,9 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 10/08/2015     |  *no meeting*      |   | | 
 | 03/08/2015     |  Francois-Xavier Briol       | On the Equivalence between Quadrature Rules and Random Features  |[Bach2015](https://hal.archives-ouvertes.fr/hal-01118276/document) | 
 | 27/07/2015     |   *no meeting*     |                  |           |
-| 20/07/2015     |    Dino   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
-| 13/07/2015     | Thibaut   | Kernel Embeddings of Conditional Distributions | [SigProcMag paper](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf)   |
-|   06/07/2015   |   Dino   |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides2_2014.pdf)   |
+| 20/07/2015     |    Dino Sejdinovic   | Random Features + Fastfood  |  [Rahimi&Recht](http://www.eecs.berkeley.edu/~brecht/papers/07.rah.rec.nips.pdf), [FastFood](http://arxiv.org/abs/1408.3060)         |   
+| 13/07/2015     | Thibaut Lienart  | Kernel Embeddings of Conditional Distributions | [SigProcMag paper](http://www.cc.gatech.edu/~lsong/papers/SonFukGre13.pdf)   |
+|   06/07/2015   |   Dino Sejdinovic  |   Basic RKHS theory    |  [notes](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_2014.pdf), [slides 1](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides1_2014.pdf), [slides 2](http://www.stats.ox.ac.uk/~sejdinov/teaching/atml14/Theory_slides2_2014.pdf)   |
 
 **Past Reading:**
 
