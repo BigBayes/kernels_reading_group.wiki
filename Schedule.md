@@ -3,7 +3,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
-| 30/11/2015   |     Krikamol Muandet    | TBD  | TBD | 
+| **Tue, 01/12/2015, 10am**   |     Krikamol Muandet    | TBD  | TBD | 
 | 23/11/2015   |     Xiaoyu Lu    | Feature Hashing for Large Scale Multitask Learning| [pdf](http://arxiv.org/pdf/0902.2206)| 
 | 16/11/2015   |     Dino Sejdinovic    | Spherical Random Features for Polynomial Kernels  | [pdf](http://research.google.com/pubs/archive/44290.pdf) | 
 | 09/11/2015   |     *no meeting*   |   |  | 
