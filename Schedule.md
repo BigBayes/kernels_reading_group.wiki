@@ -3,8 +3,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
-| **Fri, 04/12/2015, 10am**   |     Krikamol Muandet    | Towards a Learning Theory of Cause-Effect Inference  | [arxiv](http://arxiv.org/abs/1502.02398) | 
-| **Tue, 01/12/2015, 10am**   |     Krikamol Muandet    | Kernel Mean Shrinkage Estimators (and friends)  | [arxiv](http://arxiv.org/abs/1405.5505) | 
+| **Fri, 04/12/2015, 10am, OCGF seminar room**   |     Krikamol Muandet    | Towards a Learning Theory of Cause-Effect Inference  | [arxiv](http://arxiv.org/abs/1502.02398) | 
+| **Tue, 01/12/2015, 10am, OCGF seminar room**   |     Krikamol Muandet    | Kernel Mean Shrinkage Estimators (and friends)  | [arxiv](http://arxiv.org/abs/1405.5505) | 
 | 23/11/2015   |     Xiaoyu Lu    | Feature Hashing for Large Scale Multitask Learning| [pdf](http://arxiv.org/pdf/0902.2206)| 
 | 16/11/2015   |     Dino Sejdinovic    | Spherical Random Features for Polynomial Kernels  | [pdf](http://research.google.com/pubs/archive/44290.pdf) | 
 | 09/11/2015   |     *no meeting*   |   |  | 
