@@ -1,11 +1,23 @@
 Meetings are on **Mondays 3.30pm**, unless specified otherwise.  
 Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like to participate.
 
-| Date           | Presenter | Topic                  | Materials |
-|----------------|-----------|------------------------|-----------|
+## HT 2016
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+| 11/01/2016     | Owen Thomas | | |
+| 18/01/2016     |             | | |
+| 25/01/2016     | Zhu Li      | | |
+| 01/02/2016     | F-X Briol   | | |
+| 08/02/2016     |     | | |
+| 15/02/2016     | Arnold Salas| | |
+| 22/02/2016     |     | | |
+| 29/02/2016     |     | | |
+| 07/03/2016     |     | | |
+| 14/03/2016     |     | | |
 
+**Future reading suggestions:**
 
-**Future reading candidates:**
+1. Less is More: Nystrom Computational Regularization. Alessandro Rudi, Raffaello Camoriano and Lorenzo Rosasco. [arxiv](http://arxiv.org/abs/1507.04717)
 
 1. Steps Toward Deep Kernel Methods from Infinite Neural Networks. Tamir Hazan, Tommi Jaakkola. [arxiv](http://arxiv.org/abs/1508.05133)
 
