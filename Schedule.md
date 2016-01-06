@@ -4,8 +4,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 11/01/2016     | Owen Thomas     | | |
-| 18/01/2016     |                 | | |
+| 18/01/2016     | Owen Thomas     | | |
 | 25/01/2016     | Zhu Li          | | |
 | 01/02/2016     | F-X Briol       | | |
 | 08/02/2016     | Tamara Fernandez Aguilar | | |
