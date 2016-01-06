@@ -4,15 +4,15 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 11/01/2016     | Owen Thomas | | |
-| 18/01/2016     |             | | |
-| 25/01/2016     | Zhu Li      | | |
-| 01/02/2016     | F-X Briol   | | |
+| 11/01/2016     | Owen Thomas     | | |
+| 18/01/2016     |                 | | |
+| 25/01/2016     | Zhu Li          | | |
+| 01/02/2016     | F-X Briol       | | |
 | 08/02/2016     |     | | |
-| 15/02/2016     | Arnold Salas| | |
-| 22/02/2016     |     | | |
+| 15/02/2016     | Arnold Salas    | | |
+| 22/02/2016     | Jovana Mitrovic | | |
 | 29/02/2016     |     | | |
-| 07/03/2016     |     | | |
+| 07/03/2016     | Hyunjik Kim    | | |
 | 14/03/2016     |     | | |
 
 **Future reading suggestions:**
