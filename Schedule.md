@@ -1,4 +1,4 @@
-Meetings are on **Mondays 3.30pm**, unless specified otherwise.  
+Meetings are on **Mondays 3.30pm** at the Department of Statistics (St Giles'), unless specified otherwise.  
 Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like to participate.
 
 ## HT 2016
