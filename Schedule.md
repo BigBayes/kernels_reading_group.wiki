@@ -8,12 +8,12 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 18/01/2016     |                 | | |
 | 25/01/2016     | Zhu Li          | | |
 | 01/02/2016     | F-X Briol       | | |
-| 08/02/2016     |     | | |
+| 08/02/2016     | Tamara Fernandez Aguilar | | |
 | 15/02/2016     | Arnold Salas    | | |
 | 22/02/2016     | Jovana Mitrovic | | |
-| 29/02/2016     |     | | |
+| 29/02/2016     | Qinyi Zhang | | |
 | 07/03/2016     | Hyunjik Kim    | | |
-| 14/03/2016     |     | | |
+| 14/03/2016     | Thibaut Lienart    | | |
 
 **Future reading suggestions:**
 
