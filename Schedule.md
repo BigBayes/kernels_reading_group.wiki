@@ -1,5 +1,7 @@
 This is the schedule for the reading group on kernel methods and Gaussian Processes, organised by [Dino Sejdinovic](http://www.stats.ox.ac.uk/~sejdinov) and [Yee Whye Teh](http://www.stats.ox.ac.uk/~teh/).
-Meetings are on **Mondays 3.30pm** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB), unless specified otherwise.  
+
+Meetings are on **Mondays 3.30pm** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB), unless specified otherwise.
+  
 Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like to participate.
 
 ## HT 2016
