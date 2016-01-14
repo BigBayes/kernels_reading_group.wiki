@@ -7,7 +7,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 18/01/2016     | Owen Thomas     | | |
+| 18/01/2016     | Owen Thomas     | Reading "Scalable Kernel Methods via Doubly Stochastic
+Gradients" | http://arxiv.org/pdf/1407.5599.pdf |
 | 25/01/2016     | Zhu Li          | | |
 | 01/02/2016     | F-X Briol       | | |
 | 08/02/2016     | Tamara Fernandez Aguilar | | |
