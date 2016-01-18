@@ -7,8 +7,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-| 18/01/2016     | Owen Thomas  | Reading "Scalable Kernel Methods via Doubly Stochastic Gradients" | http://arxiv.org/pdf/1407.5599.pdf |
-| 25/01/2016     | Zhu Li          | | |
+| 18/01/2016     | Owen Thomas  | Scalable Kernel Methods via Doubly Stochastic Gradients | http://arxiv.org/pdf/1407.5599.pdf |
+| 25/01/2016     | Zhu Li          | Sharp analysis of low-rank kernel matrix approximations | http://arxiv.org/abs/1208.2015 |
 | 01/02/2016     | F-X Briol       | | |
 | 08/02/2016     | Tamara Fernandez Aguilar | | |
 | 15/02/2016     | Arnold Salas    | | |
