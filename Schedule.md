@@ -13,7 +13,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 08/02/2016     | Jon Cockayne | Bayesian Inverse Problems in PDEs with Probabilistic Models for Numerical Error | |
 | 15/02/2016     | Arnold Salas    | | |
 | 22/02/2016     | Jovana Mitrovic | | |
-| 29/02/2016     | Qinyi Zhang | | |
+| 29/02/2016     | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
 | 07/03/2016     | Hyunjik Kim    | | |
 | 14/03/2016     | Thibaut Lienart    | | |
 
