@@ -14,7 +14,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 15/02/2016     | Arnold Salas    | | |
 | 22/02/2016     | Jovana Mitrovic | | |
 | 29/02/2016     | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
-| 07/03/2016     | Hyunjik Kim    | | |
+| 07/03/2016     | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through. Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
 | 14/03/2016     | Thibaut Lienart    | | |
 
 **Future reading suggestions:**
