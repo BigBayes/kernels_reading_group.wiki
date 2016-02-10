@@ -25,8 +25,6 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 
 1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
 
-1. Feature Hashing for Large Scale Multitask Learning. K. Q. Weinberger, A. Dasgupta, J. Langford, A. Smola, J. Attenberg. ICML 2009. [pdf](http://arxiv.org/pdf/0902.2206)
-
 1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, [arxiv](http://arxiv.org/abs/1505.03906)
 
 2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
