@@ -19,7 +19,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 
 **Future reading suggestions:**
 
-1. Less is More: Nystrom Computational Regularization. Alessandro Rudi, Raffaello Camoriano and Lorenzo Rosasco. [arxiv](http://arxiv.org/abs/1507.04717)
+1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
 
 1. Steps Toward Deep Kernel Methods from Infinite Neural Networks. Tamir Hazan, Tommi Jaakkola. [arxiv](http://arxiv.org/abs/1508.05133)
 
@@ -30,8 +30,6 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, [arxiv](http://arxiv.org/abs/1505.03906)
 
 2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
-
-3. Kernel Mean Estimation via Spectral Filtering. Krikamol Muandet, Bharath Sriperumbudur, Bernhard Schölkopf. [arxiv](http://arxiv.org/abs/1411.0900)
 
 4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
  
