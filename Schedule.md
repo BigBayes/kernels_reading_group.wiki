@@ -13,8 +13,9 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 08/02/2016     | Jon Cockayne | Bayesian Inverse Problems in PDEs with Probabilistic Models for Numerical Error | [accompanying slides](http://www.joncockayne.com/wp-content/uploads/2016/01/MCMSki_ProbNum_PDEs.pdf) |
 | 15/02/2016     | Arnold Salas    |epsilon-Gaussian process regression | |
 | 22/02/2016     | Jovana Mitrovic | | |
-| 29/02/2016     | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
-| 07/03/2016     | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
+| 29/02/2016    | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
+| 07/03/2016 3.30pm    | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
+| 07/03/2016 4.30pm    | Hiroaki Imai    | Exponential manifold by reproducing kernel Hilbert spaces | http://www.ism.ac.jp/~fukumizu/papers/Fukumizu_2008_expfamily.pdf |
 | 14/03/2016     | Thibaut Lienart    | | |
 
 **Future reading suggestions:**
