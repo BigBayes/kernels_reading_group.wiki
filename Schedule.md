@@ -11,7 +11,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 25/01/2016     | Zhu Li          | Sharp analysis of low-rank kernel matrix approximations | http://arxiv.org/abs/1208.2015 |
 | 01/02/2016     | F-X Briol       | Probabilistic Integration |http://arxiv.org/abs/1512.00933 |
 | 08/02/2016     | Jon Cockayne | Bayesian Inverse Problems in PDEs with Probabilistic Models for Numerical Error | [accompanying slides](http://www.joncockayne.com/wp-content/uploads/2016/02/2016_02_02_YRM.pdf) |
-| 15/02/2016     | Arnold Salas    |epsilon-Gaussian process regression | [accompanying slides](https://github.com/BigBayes/kernels_reading_group/blob/master/materials/arnold_salas_slides.pdf) |
+| 15/02/2016     | Arnold Salas    |epsilon-Gaussian process regression | [accompanying slides](https://github.com/BigBayes/kernels_reading_group/raw/master/materials/arnold_salas_slides.pdf) |
 | 22/02/2016     | Jovana Mitrovic | | |
 | 29/02/2016    | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
 | 07/03/2016 3.30pm    | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
