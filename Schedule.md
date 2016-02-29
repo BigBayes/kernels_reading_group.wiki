@@ -15,7 +15,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 22/02/2016     | Jovana Mitrovic | Deep Kernel Learning | [paper] (http://arxiv.org/pdf/1511.02222v1.pdf) |
 | 29/02/2016    | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
 | 07/03/2016 3.30pm    | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
-| 07/03/2016 4.30pm    | Hiroaki Imai    | Density Estimation in Infinite Dimensional Exponential Families | [paper](http://arxiv.org/abs/1312.3516) |
+| 07/03/2016 4.30pm    | Hiroaki Imai    | Density Estimation in Infinite Dimensional Exponential Families | [paper](http://arxiv.org/pdf/1312.3516v3.pdf) |
 | 14/03/2016     | Thibaut Lienart    | | |
 
 **Future reading suggestions:**
