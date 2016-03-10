@@ -1,8 +1,16 @@
 This is the schedule for the reading group on kernel methods and Gaussian Processes, organised by [Dino Sejdinovic](http://www.stats.ox.ac.uk/~sejdinov) and [Yee Whye Teh](http://www.stats.ox.ac.uk/~teh/).
 
+After a good run of talks in Hilary Term, the reading group is taking a well deserved break. The talk schedule for TT will follow soon.
+
 Meetings are on **Mondays 3.30pm** at the Department of Statistics [St Giles' building](https://www.google.co.uk/maps/place/Oxford,+Oxfordshire+OX1+3LB), in **Seminar Room 1, LG.04** , unless specified otherwise.
   
 Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like to participate.
+
+
+## TT 2016
+| Date           | Presenter   | Topic                  | Materials |
+|----------------|-------------|------------------------|-----------|
+|11/04/2016||||
 
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
@@ -16,7 +24,6 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | 29/02/2016    | Qinyi Zhang | Nyström Computational Regularization |http://arxiv.org/abs/1507.04717 |
 | 07/03/2016 3.30pm    | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
 | 07/03/2016 4.30pm    | Hiroaki Imai    | Density Estimation in Infinite Dimensional Exponential Families | [paper](http://arxiv.org/pdf/1312.3516v3.pdf) |
-| 14/03/2016     | Thibaut Lienart    | | |
 
 **Future reading suggestions:**
 
