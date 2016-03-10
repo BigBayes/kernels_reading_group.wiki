@@ -14,6 +14,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |18/04/2016||||
 |25/04/2016|Ingmar Schuster|||
 |__Tue, 03/05/2016__|Bharath Sriperumbudur|||
+|09/05/2016|__no meeting (AISTATS)__|||
 
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
