@@ -11,7 +11,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |11/04/2016||||
-|18/04/2016|Qinyi Zhang|||
+|18/04/2016||||
 |25/04/2016|Ingmar Schuster|||
 |__Tue, 03/05/2016__|Bharath Sriperumbudur|||
 |09/05/2016|__no meeting (AISTATS)__|||
@@ -19,7 +19,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |23/05/2016|Tamara Fernandez|||
 |30/05/2016||||
 |06/06/2016||||
-|13/06/2016||||
+|13/06/2016|Qinyi Zhang|||
 
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
