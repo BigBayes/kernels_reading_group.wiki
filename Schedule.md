@@ -10,6 +10,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## TT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
+|04/04/2016|Roman Garnett|||
 |11/04/2016||||
 |18/04/2016||||
 |25/04/2016|Ingmar Schuster|||
