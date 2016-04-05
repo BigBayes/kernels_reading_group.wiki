@@ -10,17 +10,17 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 ## TT 2016
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
-|04/04/2016|Roman Garnett|Active Learning of Hyperparameters for Gaussian Processes||
+|04/04/2016|Roman Garnett<br>(Washington University in St. Louis)|Active Learning of Hyperparameters for Gaussian Processes||
 |11/04/2016||||
 |18/04/2016||||
-|25/04/2016|Ingmar Schuster|||
-|__Tue, 03/05/2016__|Bharath Sriperumbudur|||
-|09/05/2016|__no meeting (AISTATS)__|||
-|16/05/2016|Thibaut Lienart|Training generative NN via MMD opt|http://arxiv.org/pdf/1505.03906v1.pdf|
-|23/05/2016|Tamara Fernandez|||
-|30/05/2016||||
-|06/06/2016||||
-|13/06/2016|Qinyi Zhang|||
+|25/04/2016|Ingmar Schuster<br>(Universite Paris-Dauphine)|||
+|__Tue, 03/05/2016__|Bharath Sriperumbudur<br>(Pennsylvania State University)|||
+|09/05/2016|__no talk (AISTATS)__|||
+|16/05/2016|Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|http://arxiv.org/pdf/1505.03906v1.pdf|
+|23/05/2016|Tamara Fernandez<br>(internal)|||
+|30/05/2016|Xiaoyu Lu<br>(internal)|||
+|06/06/2016|Hyunjik Kim<br>(internal)|||
+|13/06/2016|Qinyi Zhang<br>(internal)|||
 
 ## HT 2016
 | Date           | Presenter   | Topic                  | Materials |
