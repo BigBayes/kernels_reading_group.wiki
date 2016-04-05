@@ -9,7 +9,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 |04/04/2016|[Roman Garnett](http://www.cse.wustl.edu/~garnett/)<br>(Washington University in St. Louis)|Active Learning of Hyperparameters for Gaussian Processes||
-|11/04/2016|[Paul Rubenstein](http://paulrubenstein.co.uk/)<br>(University of Cambridge / MPI Tubingen)|||
+|11/04/2016|[Paul Rubenstein](http://paulrubenstein.co.uk/)<br>(University of Cambridge / MPI Tubingen)|A Kernel Test for Three-Variable Interactions with Random Processes|[arXiv](http://arxiv.org/abs/1603.00929)|
 |18/04/2016||||
 |25/04/2016|[Ingmar Schuster](https://ingmarschuster.wordpress.com/)<br>(Universite Paris-Dauphine)|||
 |__Tue, 03/05/2016__|[Bharath Sriperumbudur](http://www.personal.psu.edu/bks18/)<br>(Pennsylvania State University)|||
