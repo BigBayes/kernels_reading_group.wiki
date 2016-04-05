@@ -16,7 +16,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |25/04/2016|Ingmar Schuster<br>(Universite Paris-Dauphine)|||
 |__Tue, 03/05/2016__|Bharath Sriperumbudur<br>(Pennsylvania State University)|||
 |09/05/2016|__no talk (AISTATS)__|||
-|16/05/2016|Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|http://arxiv.org/pdf/1505.03906v1.pdf|
+|16/05/2016|Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
 |23/05/2016|Tamara Fernandez<br>(internal)|||
 |30/05/2016|Xiaoyu Lu<br>(internal)|||
 |06/06/2016|Hyunjik Kim<br>(internal)|||
