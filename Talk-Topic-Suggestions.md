@@ -1,0 +1,24 @@
+
+**Reading suggestions:**
+
+1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
+
+1. Steps Toward Deep Kernel Methods from Infinite Neural Networks. Tamir Hazan, Tommi Jaakkola. [arxiv](http://arxiv.org/abs/1508.05133)
+
+1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
+
+1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, [arxiv](http://arxiv.org/abs/1505.03906)
+
+2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
+
+4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
+ 
+6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
+
+7. Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
+
+11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
+
+12. Kernels for Vector-Valued Functions: a Review. Mauricio A. Alvarez, Lorenzo Rosasco, Neil D. Lawrence. http://arxiv.org/abs/1106.6251
+
+13. Neal, R. M. (1994) ``Priors for infinite networks'', Technical Report CRG-TR-94-1, Dept. of Computer Science, University of Toronto. [pdf](http://www.cs.toronto.edu/~radford/ftp/pin.pdf)
