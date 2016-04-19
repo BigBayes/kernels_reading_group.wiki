@@ -12,7 +12,7 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |11/04/2016|[Paul Rubenstein](http://paulrubenstein.co.uk/)<br>(University of Cambridge / MPI Tubingen)|A Kernel Test for Three-Variable Interactions with Random Processes|[arXiv](http://arxiv.org/abs/1603.00929)|
 |18/04/2016|__no talk__|||
 |25/04/2016, __LG.03__|[Ingmar Schuster](https://ingmarschuster.wordpress.com/)<br>(Universite Paris-Dauphine)|Kernel Sequential Monte Carlo|[arXiv](http://arxiv.org/abs/1510.03105)|
-|__Tue, 03/05/2016, LG.03, 3pm-4pm__|[Bharath Sriperumbudur](http://www.personal.psu.edu/bks18/)<br>(Pennsylvania State University)|||
+|__Tue, 03/05/2016, LG.03, 3pm__|[Bharath Sriperumbudur](http://www.personal.psu.edu/bks18/)<br>(Pennsylvania State University)|||
 |09/05/2016|__no talk (AISTATS)__|||
 |16/05/2016|Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
 |23/05/2016|Tamara Fernandez<br>(internal)|||
