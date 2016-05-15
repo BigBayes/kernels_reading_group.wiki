@@ -15,8 +15,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |__Tue, 03/05/2016, LG.03, 3pm__|[Bharath Sriperumbudur](http://www.personal.psu.edu/bks18/)<br>(Pennsylvania State University)|Minimax Estimation of Kernel Mean Embeddings| [arXiv](http://arxiv.org/abs/1602.04361)|
 |09/05/2016|__no talk (AISTATS)__|||
 |16/05/2016|__no talk__|||
-|23/05/2016, 3.30pm| Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
-|23/05/2016, 4pm|Tamara Fernandez<br>(internal)|||
+|23/05/2016, __3.30pm__| Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
+|23/05/2016, __4pm__|Tamara Fernandez<br>(internal)|||
 |30/05/2016|Xiaoyu Lu<br>(internal)|||
 |06/06/2016|Hyunjik Kim<br>(internal)|||
 |13/06/2016|Qinyi Zhang<br>(internal)|||
