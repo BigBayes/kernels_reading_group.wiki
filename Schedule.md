@@ -17,7 +17,5 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |16/05/2016|__no talk__|||
 |23/05/2016, __3.30pm__| Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
 |23/05/2016, __4pm__|Tamara Fernandez<br>(internal)|||
-|30/05/2016|__no talk__|||
-|06/06/2016|__no talk__|||
-|13/06/2016|Qinyi Zhang<br>(internal)|A Kernel Test of Goodness of Fit|[arXiv](https://arxiv.org/pdf/1602.02964.pdf)|
+|**TBC**|Qinyi Zhang<br>(internal)|A Kernel Test of Goodness of Fit|[arXiv](https://arxiv.org/pdf/1602.02964.pdf)|
 |20/06/2016|Xiaoyu Lu<br>(internal)|||
