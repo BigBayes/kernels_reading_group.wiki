@@ -10,11 +10,8 @@ Contact [Dino](http://www.stats.ox.ac.uk/~sejdinov/contact/) if you would like t
 |----------------|-------------|------------------------|-----------|
 |04/04/2016|[Roman Garnett](http://www.cse.wustl.edu/~garnett/)<br>(Washington University in St. Louis)|Active Learning of Hyperparameters for Gaussian Processes||
 |11/04/2016|[Paul Rubenstein](http://paulrubenstein.co.uk/)<br>(University of Cambridge / MPI Tubingen)|A Kernel Test for Three-Variable Interactions with Random Processes|[arXiv](http://arxiv.org/abs/1603.00929)|
-|18/04/2016|__no talk__|||
 |25/04/2016, __LG.03__|[Ingmar Schuster](https://ingmarschuster.wordpress.com/)<br>(Universite Paris-Dauphine)|Kernel Sequential Monte Carlo|[arXiv](http://arxiv.org/abs/1510.03105)|
 |__Tue, 03/05/2016, LG.03, 3pm__|[Bharath Sriperumbudur](http://www.personal.psu.edu/bks18/)<br>(Pennsylvania State University)|Minimax Estimation of Kernel Mean Embeddings| [arXiv](http://arxiv.org/abs/1602.04361)|
-|09/05/2016|__no talk (AISTATS)__|||
-|16/05/2016|__no talk__|||
 |23/05/2016, __3.30pm__| Thibaut Lienart<br>(internal)|Training generative NN via MMD opt|[arXiv](http://arxiv.org/pdf/1505.03906v1.pdf)|
 |23/05/2016, __4pm__|Tamara Fernandez<br>(internal)|||
 |**TBC**|Qinyi Zhang<br>(internal)|A Kernel Test of Goodness of Fit|[arXiv](https://arxiv.org/pdf/1602.02964.pdf)|
