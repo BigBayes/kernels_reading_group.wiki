@@ -7,8 +7,6 @@
 
 1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
 
-1. Training generative neural networks via Maximum Mean Discrepancy optimization. Gintare Karolina Dziugaite, Daniel M. Roy, Zoubin Ghahramani, [arxiv](http://arxiv.org/abs/1505.03906)
-
 2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
 
 4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
