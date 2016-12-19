@@ -13,8 +13,6 @@
 
 4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
  
-6. Reproducing kernel Hilbert spaces of Gaussian priors. A. W. van der Vaart and J. H. van Zanten. http://arxiv.org/pdf/0805.3252.pdf
-
 7. Randomized sketches for kernels: Fast and optimal non-parametric regression. Yun Yang, Mert Pilanci, Martin J. Wainwright. http://arxiv.org/abs/1501.06195
 
 11. Fast Randomized Kernel Methods With Statistical Guarantees. Ahmed El Alaoui, Michael W. Mahoney. http://arxiv.org/abs/1411.0306
