@@ -1,6 +1,12 @@
 
 **Reading suggestions:**
 
+1. [Book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128) by Grace Wahba.
+
+1. I. Steinwart, P. Thomann, and N. Schmid, Learning with hierarchical Gaussian kernels, tech. rep., Fakultät für Mathematik und Physik, Universität Stuttgart, 2016. [preprint.pdf](http://arxiv.org/abs/1612.00824)
+
+1. P. Thomann, I. Steinwart, I. Blaschzyk, and M. Meister, Spatial decompositions for large scale SVMs, tech. rep., Fakultät für Mathematik und Physik, Universität Stuttgart, 2016. [preprint.pdf](https://arxiv.org/abs/1612.00374)  
+
 1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
 
 1. Steps Toward Deep Kernel Methods from Infinite Neural Networks. Tamir Hazan, Tommi Jaakkola. [arxiv](http://arxiv.org/abs/1508.05133)
