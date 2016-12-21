@@ -1,6 +1,8 @@
 
 **Reading suggestions:**
 
+1. Joint quantile regression in vector-valued RKHSs, Maxime Sangnier, Olivier Fercoq, Florence d’Alché-Buc,  [pdf](https://papers.nips.cc/paper/6239-joint-quantile-regression-in-vector-valued-rkhss.pdf)
+
 1. [Book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128) by Grace Wahba.
 
 1. I. Steinwart, P. Thomann, and N. Schmid, Learning with hierarchical Gaussian kernels, tech. rep., Fakultät für Mathematik und Physik, Universität Stuttgart, 2016. [preprint.pdf](http://arxiv.org/abs/1612.00824)
