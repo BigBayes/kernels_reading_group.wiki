@@ -11,11 +11,9 @@
 
 1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
 
-1. Steps Toward Deep Kernel Methods from Infinite Neural Networks. Tamir Hazan, Tommi Jaakkola. [arxiv](http://arxiv.org/abs/1508.05133)
+1. End-to-End Kernel Learning with Supervised Convolutional Kernel Networks. Julien Mairal. [pdf](https://hal.inria.fr/hal-01387399)
 
 1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
-
-2. Convolutional Kernel Networks. Julien Mairal, Piotr Koniusz, Zaid Harchaoui, Cordelia Schmid, NIPS 2014. [pdf](http://papers.nips.cc/paper/5348-convolutional-kernel-networks.pdf)
 
 4. Supersamples from Kernel-Herding. Y. Chen, M. Welling and A. Smola. UAI 2010. [pdf](http://www.ics.uci.edu/~welling/publications/papers/UAI2010.pdf)
  
