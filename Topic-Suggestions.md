@@ -14,6 +14,8 @@ Motonobu Kanagawa, Bharath Sriperumbudur, Kenji Fukumizu. [arxiv](https://arxiv.
 
 1. P. Thomann, I. Steinwart, I. Blaschzyk, and M. Meister, Spatial decompositions for large scale SVMs, 2016. [preprint.pdf](https://arxiv.org/abs/1612.00374)  
 
+1. Emanuel Parzen, Extraction and Detection Problems and Reproducing Kernel Hilbert Spaces, 1962. [Paper](http://epubs.siam.org/doi/abs/10.1137/0301004)
+
 1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
 
 1. End-to-End Kernel Learning with Supervised Convolutional Kernel Networks. Julien Mairal. [pdf](https://hal.inria.fr/hal-01387399)
