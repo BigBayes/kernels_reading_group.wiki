@@ -1,5 +1,7 @@
 
 **Reading suggestions:**
+(Papers that have been presented previously marked by ~~strikethrough~~)
+
 
 3. [Book](http://epubs.siam.org/doi/book/10.1137/1.9781611970128) by Grace Wahba.
 
@@ -18,7 +20,7 @@ Motonobu Kanagawa, Bharath Sriperumbudur, Kenji Fukumizu. [arxiv](https://arxiv.
 
 1. Hilbert Space Methods for Reduced-Rank Gaussian Process Regression. Arno Solin, Simo Sarkka. [arxiv](http://arxiv.org/abs/1401.5508)
 
-1. End-to-End Kernel Learning with Supervised Convolutional Kernel Networks. Julien Mairal. [pdf](https://hal.inria.fr/hal-01387399)
+1. ~~End-to-End Kernel Learning with Supervised Convolutional Kernel Networks. Julien Mairal. [pdf](https://hal.inria.fr/hal-01387399)~~
 
 1. Information Rates of Nonparametric Gaussian Process Methods. Aad van der Vaart, Harry van Zanten; JMLR 12(Jun):2095−2119, 2011. [pdf](http://www.jmlr.org/papers/volume12/vandervaart11a/vandervaart11a.pdf)
 
