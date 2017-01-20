@@ -10,7 +10,7 @@ Motonobu Kanagawa, Bharath Sriperumbudur, Kenji Fukumizu. [arxiv](https://arxiv.
 
 1. Universality of Mallows' and degeneracy of Kendall's kernels for rankings. Horia Mania, Aaditya Ramdas, Martin J. Wainwright, Michael I. Jordan, Benjamin Recht. [arxiv](https://arxiv.org/abs/1603.08035)
 
-2.~~ Joint quantile regression in vector-valued RKHSs, Maxime Sangnier, Olivier Fercoq, Florence d’Alché-Buc,  [pdf](https://papers.nips.cc/paper/6239-joint-quantile-regression-in-vector-valued-rkhss.pdf)~~
+2. ~~Joint quantile regression in vector-valued RKHSs, Maxime Sangnier, Olivier Fercoq, Florence d’Alché-Buc,  [pdf](https://papers.nips.cc/paper/6239-joint-quantile-regression-in-vector-valued-rkhss.pdf)~~
 
 4. I. Steinwart, P. Thomann, and N. Schmid, Learning with hierarchical Gaussian kernels, 2016. [preprint.pdf](http://arxiv.org/abs/1612.00824)
 
