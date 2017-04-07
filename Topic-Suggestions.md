@@ -12,7 +12,7 @@ Motonobu Kanagawa, Bharath Sriperumbudur, Kenji Fukumizu. [arxiv](https://arxiv.
 
 2. ~~Joint quantile regression in vector-valued RKHSs, Maxime Sangnier, Olivier Fercoq, Florence d’Alché-Buc,  [pdf](https://papers.nips.cc/paper/6239-joint-quantile-regression-in-vector-valued-rkhss.pdf)~~
 
-4. I. Steinwart, P. Thomann, and N. Schmid, Learning with hierarchical Gaussian kernels, 2016. [preprint.pdf](http://arxiv.org/abs/1612.00824)
+4. ~~I. Steinwart, P. Thomann, and N. Schmid, Learning with hierarchical Gaussian kernels, 2016. [preprint.pdf](http://arxiv.org/abs/1612.00824)~~
 
 1. P. Thomann, I. Steinwart, I. Blaschzyk, and M. Meister, Spatial decompositions for large scale SVMs, 2016. [preprint.pdf](https://arxiv.org/abs/1612.00374)  
 
