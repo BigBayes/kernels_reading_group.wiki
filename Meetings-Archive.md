@@ -40,6 +40,7 @@
 | 07/03/2016 3.30pm    | Hyunjik Kim    | Structure Discovery in Nonparametric Regression through Compositional Kernel Search | http://arxiv.org/pdf/1302.4922.pdf |
 | 07/03/2016 4.30pm    | Hiroaki Imai    | Density Estimation in Infinite Dimensional Exponential Families | [paper](http://arxiv.org/pdf/1312.3516v3.pdf) |
 
+
 ##2015
 | Date           | Presenter | Topic                  | Materials |
 |----------------|-----------|------------------------|-----------|
