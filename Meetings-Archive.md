@@ -1,4 +1,4 @@
-## Summer 2017
+## TT 2017
 | Date           | Presenter   | Topic                  | Materials |
 |----------------|-------------|------------------------|-----------|
 | 23/06/2017 | Hyunjik | Asynchronous Distributed Variational Gaussian Process for Regression (ICML 2017)| [paper](https://arxiv.org/pdf/1704.06735.pdf) |
